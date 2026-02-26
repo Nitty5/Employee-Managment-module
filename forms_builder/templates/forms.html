@@ -1,0 +1,37 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Form Builder</title>
+    <link rel="stylesheet" href="{% static 'forms/css/forms.css' %}">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Dynamic Form Builder</h2>
+
+        <div class="form-create">
+            <input type="text" id="form_name" placeholder="Enter Form Name">
+
+            <div id="fields_container"></div>
+
+            <button onclick="addField()">Add Field</button>
+            <button onclick="createForm()">Create Form</button>
+        </div>
+
+        <hr>
+
+        <h3>All Forms</h3>
+        <div id="forms_list"></div>
+
+    </div>
+
+    <script src="{% static 'forms/js/forms.js' %}"></script>
+
+</body>
+
+</html>
